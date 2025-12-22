@@ -8,10 +8,10 @@
 <!-- Social Links -->
 <p align="center">
 <a href="mailto:vishwajeetsurvase14@gmail.com"><img align="center" src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
-<a href="https://www.linkedin.com/in/vishwajeet-survase-394355229/" target="blank"><img align="center" src="https://img.shields.io/badge/linkedin-%230077B5.svg?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" height="27" /></a>
-<a href="https://github.com/Bicshow" target="blank"><img align="center" src="https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" height="27" /></a>
+<a href="https://www.linkedin.com/in/vishwajeet-survase" target="blank"><img align="center" src="https://img.shields.io/badge/linkedin-%230077B5.svg?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" height="27" /></a>
+<a href="https://github.com/Vishwajeet-2005" target="blank"><img align="center" src="https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" height="27" /></a>
 <a href="https://www.instagram.com/vishwajeet_012/" target="blank"><img align="center" src="https://img.shields.io/badge/Instagram-%23E4405F.svg?style=for-the-badge&logo=Instagram&logoColor=white" alt="Instagram" height="27" /></a>
-<a href="https://leetcode.com/u/VishwajeetSurvase/" target="blank"><img align="center" src="https://img.shields.io/badge/LeetCode-000000?style=for-the-badge&logo=LeetCode&logoColor=#d16c06" alt="LeetCode" height="27" /></a>
+<a href="[https://leetcode.com/u/VishwajeetSurvase/](https://leetcode.com/u/mxbX4BPavX/)" target="blank"><img align="center" src="https://img.shields.io/badge/LeetCode-000000?style=for-the-badge&logo=LeetCode&logoColor=#d16c06" alt="LeetCode" height="27" /></a>
 </p>
 
 <p align="center">
