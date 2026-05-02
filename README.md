@@ -42,7 +42,7 @@ Vishwajeet-Survase@github:~$ ./about-me.sh
 ```
 
 ## 🏆 GitHub Trophies
-[![trophy](https://github-profile-trophy.vercel.app/?username=Bicshow&theme=radical&no-frame=false&no-bg=true&margin-w=4&margin-h=4)](https://github.com/Bicshow)
+[![trophy](https://github-profile-trophy.vercel.app/?username=Bicshow&theme=radical&no-frame=false&no-bg=true&margin-w=4&margin-h=4)](https://github.com/Vishwajeet-2005)
 
 ## 🛠️ Tech Stack
 <div align="center">
@@ -83,13 +83,13 @@ Vishwajeet-Survase@github:~$ ./about-me.sh
 ## 📊 GitHub Stats & Activity
 <div align="center">
   
-![Vishwajeet's GitHub Stats](https://github-readme-stats.vercel.app/api?username=Bicshow&show_icons=true&theme=radical&include_all_commits=true&hide_border=true)
+![Vishwajeet's GitHub Stats](https://github-readme-stats.vercel.app/api?username=Vishwajeet-2005&show_icons=true&theme=radical&include_all_commits=true&hide_border=true)
 
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Bicshow&layout=compact&theme=radical&hide_border=true&langs_count=8)
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Vishwajeet-2005&layout=compact&theme=radical&hide_border=true&langs_count=8)
 
-![GitHub Streak](https://streak-stats.demolab.com/?user=Bicshow&theme=radical&hide_border=true)
+![GitHub Streak](https://streak-stats.demolab.com/?user=Vishwajeet-2005&theme=radical&hide_border=true)
 
-![GitHub Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=Bicshow&theme=react-dark&hide_border=true&area=true)
+![GitHub Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=Vishwajeet-2005&theme=react-dark&hide_border=true&area=true)
 
 </div>
 
@@ -100,22 +100,22 @@ Vishwajeet-Survase@github:~$ ./about-me.sh
 
 ## 📌 Featured Projects
 
-### 🌟 [Health Advisor - Doctor Appointment System](https://github.com/Bicshow/HealthAdvisor)
+### 🌟 [Health Advisor - Doctor Appointment System](https://github.com/Vishwajeet-2005/HealthAdvisor)
 **Full-stack medical appointment platform with real-time features**
 - React.js • Node.js • Express.js • MongoDB • Socket.IO
 - Real-time chat & notifications • JWT authentication • Appointment scheduling
 
-### 🌟 [Expense Tracker](https://github.com/Bicshow/Expense-Tracker)
+### 🌟 [Expense Tracker](https://github.com/Vishwajeet-2005/Expense-Tracker)
 **Personal finance management application**
 - React.js • Node.js • Express.js • MongoDB • Chart.js
 - Expense categorization • Visual analytics • Budget tracking
 
-### 🌟 [Blog Application](https://github.com/Bicshow/Blog-Application)
+### 🌟 [Blog Application](https://github.com/Vishwajeet-2005/Blog-Application)
 **Full-featured blogging platform**
 - React.js • Node.js • Express.js • MongoDB • Quill Editor
 - Rich text editor • Comment system • User authentication
 
-### 🌟 [Restaurant Website](https://github.com/Bicshow/Restaurant-website)
+### 🌟 [Restaurant Website](https://github.com/Vishwajeet-2005/Restaurant-website)
 **Modern restaurant website with online ordering**
 - HTML • CSS • JavaScript • Bootstrap
 - Responsive design • Menu system • Contact forms
@@ -128,13 +128,13 @@ Vishwajeet-Survase@github:~$ ./about-me.sh
 ## 📫 Let's Connect
 - 📧 **Email**: vishwajeetsurvase14@gmail.com
 - 💼 **LinkedIn**: [Vishwajeet Survase](https://www.linkedin.com/in/vishwajeet-survase-394355229/)
-- 💻 **GitHub**: [Bicshow](https://github.com/Bicshow)
+- 💻 **GitHub**: [Vishwajeet-2005](https://github.com/Vishwajeet-2005)
 - 🏆 **LeetCode**: [VishwajeetSurvase](https://leetcode.com/u/VishwajeetSurvase/)
 - 📸 **Instagram**: [@vishwajeet_012](https://www.instagram.com/vishwajeet_012/)
 
 ## 🐍 Contribution Snake
 <div align="center">
-  <img src="https://raw.githubusercontent.com/Bicshow/Bicshow/output/github-contribution-grid-snake.svg" alt="Snake animation" />
+  <img src="https://raw.githubusercontent.com/Vishwajeet-2005/Vishwajeet-2005/output/github-contribution-grid-snake.svg" alt="Snake animation" />
 </div>
 
 <p align="center">
@@ -147,7 +147,7 @@ Vishwajeet-Survase@github:~$ ./about-me.sh
 
 *Feel free to explore my repositories and don't hesitate to reach out for collaborations or opportunities!*
 
-![Visitor Count](https://profile-counter.glitch.me/Bicshow/count.svg)
+![Visitor Count](https://profile-counter.glitch.me/Vishwajeet-2005/count.svg)
 
 </div>
 
