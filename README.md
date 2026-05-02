@@ -42,7 +42,7 @@ Vishwajeet-Survase@github:~$ ./about-me.sh
 ```
 
 ## 🏆 GitHub Trophies
-[![trophy](https://github-profile-trophy.vercel.app/?username=Bicshow&theme=radical&no-frame=false&no-bg=true&margin-w=4&margin-h=4)](https://github.com/Vishwajeet-2005)
+[![trophy](https://github-profile-trophy.vercel.app/?username=Vishwajeet-2005&theme=radical&no-frame=false&no-bg=true&margin-w=4&margin-h=4)](https://github.com/Vishwajeet-2005)
 
 ## 🛠️ Tech Stack
 <div align="center">
